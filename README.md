@@ -35,7 +35,7 @@ The directory structure of a template should look something like this
             └── pre-init
 ```
 
-The files `post-init` and `pre-init` are scripts that run before or after the files from the template has been copied over.
+The files `post-init` and `pre-init` are scripts that run before or after (respectively) the files from the template has been copied over.
 Files copied from the templates overwrite local ones.
 
 The `post-init` and `pre-init` scripts should prefabbly start with these (optional)
