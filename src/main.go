@@ -17,7 +17,7 @@ const postInitScriptName = "post-init"
 func main() {
 	app := cli.NewApp()
 	app.Name = "gensis"
-	app.Version = "0.0.1"
+	app.Version = "0.1.0"
 	app.Usage = "A Project Templating CLI"
 
 	app.Description = "The templates go in ~/.config/gensis/templates. See the README for more infomation"
