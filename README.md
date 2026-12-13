@@ -51,3 +51,23 @@ In any of the files, except the scripts, you can use `{{PROJECT_NAME}}`, the cli
 Scripts should use the `$PROJECT_NAME` env instead.
 `$OUT_DIR` is also avaliale for scripts.
 
+## Installing
+
+#### Dependencies: 
+ - go
+
+```bash
+git clone https://github.com/futurekismo-oss/gensis
+cd gensis && go build
+./gensis
+```
+use `go install` to install it globally. Make sure `$GOBIN` is in `$PATH`
+
+### Nixos
+
+```bash
+nix run github:futurekismo-oss/gensis
+# or
+nix profile add github:futurekismo-oss/gensis
+```
+Try to do it the declarative way
