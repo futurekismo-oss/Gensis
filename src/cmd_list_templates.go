@@ -10,7 +10,7 @@ import (
 func ListTemplatesCmd() *cli.Command {
 	return &cli.Command{
 		Name:   "list-templates",
-		Usage:  "List all the templates avaliable in ~/.config/gensis",
+		Usage:  "List all the templates available in ~/.config/gensis",
 		Action: listTemplates,
 	}
 }
@@ -25,7 +25,7 @@ func listTemplates(ctx *cli.Context) {
 	for _, entry := range entries {
 		if entry.IsDir() {
 			found = true
-			println("Avaliable Templates: ")
+			println("Available Templates: ")
 			fmt.Printf(" - %s\n", entry.Name())
 		}
 	}

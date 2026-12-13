@@ -20,7 +20,7 @@ func main() {
 	app.Version = "0.1.0"
 	app.Usage = "A Project Templating CLI"
 
-	app.Description = "The templates go in ~/.config/gensis/templates. See the README for more infomation"
+	app.Description = "The templates go in ~/.config/gensis/templates. See the README for more information"
 
 	app.Commands = []*cli.Command{
 		ListTemplatesCmd(),

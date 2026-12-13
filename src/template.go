@@ -92,8 +92,8 @@ func runScript(scriptPath, workDir, projectName string) {
 	cmd.Stderr = os.Stderr
 	cmd.Env = append(
 		os.Environ(),
-		"GENSIS_PROJECT_NAME="+projectName,
-		"GENSIS_OUT_DIR="+workDir,
+		"PROJECT_NAME="+projectName,
+		"OUT_DIR="+workDir,
 	)
 
 	err = cmd.Run()
