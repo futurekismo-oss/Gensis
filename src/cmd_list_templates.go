@@ -22,10 +22,10 @@ func listTemplates(ctx *cli.Context) {
 	must(err)
 
 	found := false
+	println("Available Templates: ")
 	for _, entry := range entries {
 		if entry.IsDir() {
 			found = true
-			println("Available Templates: ")
 			fmt.Printf(" - %s\n", entry.Name())
 		}
 	}
