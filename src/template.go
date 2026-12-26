@@ -73,13 +73,11 @@ func isBinary(data []byte) bool {
 func runScript(scriptPath, workDir, projectName string) {
 	info, err := os.Stat(scriptPath)
 	if os.IsNotExist(err) {
-		println("%s does not exist", info)
 		return
 	}
 	must(err)
 
 	if info.IsDir() {
-		println("%s is a directory", info)
 		return
 	}
 
